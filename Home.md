@@ -1,4 +1,4 @@
-====== Welcome Strothoff Students ======
+# Welcome Strothoff Students
 Over the next few days I will add instructions which you should follow to prepare for our training session.
 
 Please understand you MUST follow these steps BEFORE our time together.  **There will be no time to do this together.**
